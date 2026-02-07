@@ -1,0 +1,219 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: API Testing Lab
+meta:
+  id: wrk_38d2c728a83d463ea5f1be1d1124d9d1
+  created: 1770494302284
+  modified: 1770494302284
+  description: ""
+collection:
+  - name: JSONPlaceholder
+    meta:
+      id: fld_c1a5aadc040149789fca963077babe3b
+      created: 1770494482550
+      modified: 1770494505336
+      sortKey: -1770494482550
+      description: ""
+    children:
+      - url: https://jsonplaceholder.typicode.com/posts
+        name: GET All Posts
+        meta:
+          id: req_073b6fab9b9a42a0bdd373748fdabb95
+          created: 1770494535368
+          modified: 1770494583043
+          isPrivate: false
+          description: ""
+          sortKey: -1770494535368
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://jsonplaceholder.typicode.com/posts/1
+        name: GET Single Post
+        meta:
+          id: req_9da5d23c690c4ced87a73a9118653bc3
+          created: 1770494619120
+          modified: 1770494653469
+          isPrivate: false
+          description: ""
+          sortKey: -1770494619120
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://jsonplaceholder.typicode.com/posts
+        name: CREATE post
+        meta:
+          id: req_2a762362d10f4b239ce8d5a1a6a127f8
+          created: 1770494682546
+          modified: 1770494845819
+          isPrivate: false
+          description: ""
+          sortKey: -1770494682546
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "title": "Mi prueba",
+              "body": "Este es un post de prueba",
+              "userId": 1
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://jsonplaceholder.typicode.com/posts/1
+        name: UPDATE post
+        meta:
+          id: req_395065918e654e5089c1fcecd4be1b9e
+          created: 1770494742132
+          modified: 1770494877796
+          isPrivate: false
+          description: ""
+          sortKey: -1770494742132
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "title": "Mi prueba",
+              "body": "Este es un post de prueba para update",
+              "userId": 1
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://jsonplaceholder.typicode.com/posts/1
+        name: DELETE post
+        meta:
+          id: req_7506a216db23485bb5286fc296501105
+          created: 1770494780835
+          modified: 1770494802566
+          isPrivate: false
+          description: ""
+          sortKey: -1770494780835
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: GitHub API
+    meta:
+      id: fld_5a9638c0c3a64424a3aef019918cb4f5
+      created: 1770494497226
+      modified: 1770494503356
+      sortKey: -1770494497226
+      description: ""
+    children:
+      - url: https://api.github.com/users/octocat
+        name: GET user
+        meta:
+          id: req_16eaf120225e439493398370d6a80a7d
+          created: 1770494905878
+          modified: 1770494925172
+          isPrivate: false
+          description: ""
+          sortKey: -1770494905878
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://api.github.com/repos/octocat/Hello-World
+        name: GET repo
+        meta:
+          id: req_7097cf1b56a94d5bba8adf4e6275614b
+          created: 1770494939861
+          modified: 1770494948927
+          isPrivate: false
+          description: ""
+          sortKey: -1770494939861
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_914c244d86c444199a2fa90cabd45ae6a661e2eb
+    created: 1770494302289
+    modified: 1770494302289
+environments:
+  name: Base Environment
+  meta:
+    id: env_914c244d86c444199a2fa90cabd45ae6a661e2eb
+    created: 1770494302287
+    modified: 1770494302287
+    isPrivate: false
